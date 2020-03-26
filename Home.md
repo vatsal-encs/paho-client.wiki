@@ -1,9 +1,9 @@
 ### About myself
 I'm Vatsal Sisodiya, a graduate student of **Masters in Software Engineering** program at Concordia University.
 
-Apart from college studies, I do competitive programming on LeetCode and online computer science courses (edx, Coursera, Udacity) to improve myself as a software developer. I have 2+ years of professional work experience in C, IoT, NodeJS, and Python programming. Also, I am an active contributor to various open source projects.
+Apart from college studies, I do competitive programming on LeetCode and online computer science courses (Coursera, Udacity) to improve myself as a software developer. I have 2+ years of professional work experience in C, IoT, NodeJS, and Python programming. Also, I am an active contributor to various open source projects.
 
-I can easily work 20-30 hours per week or even more according to the requirements.
+I can work 20-30 hours per week or even more according to the requirements.
 
 **Location**: Montreal, Canada (GMT - 4)
 
@@ -41,46 +41,47 @@ I have used syslog-ng in my project called: Earth quake sensor. Basically, this 
 - Creating new source/destination in syslog-ng
 
 ## Project timeline
-### 6 May - 26 May: (Community Bonding Period)
+### May 4 - June 1: (Community Bonding Period)
 - Increase familiarity with the mentor and the community
-- Improve my knowledge of Debun script and usage
+- Improve my knowledge of how to create a new source/destination module in syslog-ng
 
-### 27 May - 10 June:
+### June 1 - June 15:
 - Locate files which are referenced in the configuration
 (e.g. properties file in case of kafka destination)
 - Make a new function in Debun script which can list those files
 - Setup a testbench of various Unix systems such as Solaris, FreeBSD, Fedora, Oracle etc.
 
-### 10 June - 22 June:
+### June 16 - June 28:
 - Develop tests using shunit2 framework for newly added functionality
 - Test the code on different Unix systems (i.e. using testbench or configuring a virtual machine)
 - Code review with the mentor
 
-### 22 June - 24 June:
+### June 29 - July 3:
 - Submit Phase 1 evaluation
+- Note down feedback from metro
 
-### 24 June - 8 July:
+### July 4 - July 15:
 - Phase 1 Review and Changes
 - Implement a function which can collect syslog-ng's internal logs with possibly 
 higher log level (debug, info, notice, warm, err)
 
-### 8 July - 22 July:
+### July 16 - July 26:
 - Develop test cases for newly added code in Debun
 - Code review and changes
 - Bug fixing
 
-### 22 July - 24 July:
+### July 27- July 31:
 - Submit Phase 2 evaluation
 
-### 24 July - 9 Aug:
+### Aug 1 - Aug 17:
 - Complete the remaining tasks
 - Write documentation
 
-### 9 Aug - 19 Aug:
+### Aug 17 - Aug 23:
 - Buffer Period
 - Review both the code and the documentation
 
-### 19 Aug - 26 Aug:
+### Aug 24 - Aug 31:
 - Make a new pull request on syslog-ng for all completed tasks of Debun project
 - Fix code reviews of pull request
 - Submit final evaluation
