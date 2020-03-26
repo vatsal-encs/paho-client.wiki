@@ -1,9 +1,7 @@
 ### About myself
-I'm Mehul Prajapati, a graduate student in **Masters of Applied Computer Science** program at Concordia University.
+I'm Vatsal Sisodiya, a graduate student in **Masters in Software Engineering** program at Concordia University.
 
-I had participated in GSoC 2018 with a project called syslog-ng: Redis interface.
-
-Apart from college studies, I do competitive programming on HackerRank and online computer science courses (edx, Coursera, Udacity) to improve myself as a software developer. I have 6+ years of professional work experience in C, Linux Bash Shell, and Python programming. Also, I am an active contributor to various open source projects.
+Apart from college studies, I do competitive programming on LeetCode and online computer science courses (edx, Coursera, Udacity) to improve myself as a software developer. I have 2+ years of professional work experience in C, IoT, NodeJS, and Python programming. Also, I am an active contributor to various open source projects.
 
 I can easily work 20-30 hours per week or even more according to the requirements.
 
@@ -12,38 +10,35 @@ I can easily work 20-30 hours per week or even more according to the requirement
 #### Contact Information
 |Name|Link|
 |:---|:---|
-|Email| mehulprajapati2802@gmail.com|
-|Github| https://github.com/mehul-m-prajapati|
-|Linkedin| https://www.linkedin.com/in/mehulmp/|
-|Twitter| https://twitter.com/Mehul2802|
-|Medium| https://medium.com/@Mehul2802|
+|Email| vatsal.encs@gmail.com|
+|Github| https://github.com/vatsal-encs|
+|Telegram| |
 
 ### Project overview
-The syslog-ng-debun tool collects and saves information about your syslog-ng OSE installation, making troubleshooting easier. The goal of this project is to improve the current debun tool by adding new features and developing tests of newly added features.
+MQTT is a machine-to-machine (M2M)/"Internet of Things" connectivity protocol. It was designed as an extremely lightweight publish/subscribe messaging transport. It is useful for connections with remote locations where a small code footprint is required and/or network bandwidth is at a premium. The main goal is to create MQTT subscriber/publisher in syslog-ng, over the already present TCP/IP implementation.
 
 ### Deliverables of the project:
-- Collect files referenced in configuration (such as properties file in case of kafka destination)
-- Collect syslog-ng's internal logs with possibly higher log level (debug)
-- Create tests using [shunit2](https://github.com/kward/shunit2) for Debun
+- The functioning MQTT source and/or destination
+- Criterion test cases
+- New feature documentation
 
 ### Why the project is interesting for me?
 I like to do scripting tasks which can automate the things. I am fascinated with the design of syslog-ng.
 I have used syslog-ng in my project called: Earth quake sensor. Basically, this product can sense the earthquake and then it can send the sensor measurements over Amazon Cloud. On Amazon EC2 cloud instance, I had configured syslog-ng to listen for alarm messages and log those messages in files.
 
-### What are knowledge areas required for the success of the project? 
-- Understanding of Debun tool
-- Familiarity with shell scripting
-- Familiarity with different UNIX systems
+### What are the knowledge areas required for the success of the project? 
+- Working knowledge of MQTT publisher/subscriber
+- How a publisher/subscriber model looks like in C (Paho library)
+- Different aspects and difficulties of high-performance message transfer
 
 ### I am comfortable with
-- Linux Bash shell scripting: https://github.com/mehul-m-prajapati/bash-scripts
+- MQTT protocol specifications: https://github.com/vatsal-encs/paho-client
 - Python and C programming
 - git (Contribution through Pull requests)
-- Various Unix flavors: Red Hat, Ubuntu, Solaris, Fedora, AIX, HPUX, Oracle, FreeBSD
 
 ### I need to improve on
-- Familiarity with the internal working of Debun
-- Debun tool coding style
+- Familiarity with TCP/IP and TLS
+- Creating new source/destination in syslog-ng
 
 ## Project timeline
 ### 6 May - 26 May: (Community Bonding Period)
@@ -93,23 +88,8 @@ higher log level (debug, info, notice, warm, err)
 ### Contributions to syslog-ng:
 I am actively participating in gitter conversations. Also, I am directly contributing to the syslog-ng's issues. 
 
-### Pull Requests (Feb 2019 - Present)
+### Pull Requests (March 2020 - Present)
 |No.|Description|Link
 |:---|:---|:---|
-|1|test_aux_data: rewrite test cases in criterion | [#2583](https://github.com/balabit/syslog-ng/pull/2583)
-|2|test_template_on_error: rewrite test cases in criterion | [#2584](https://github.com/balabit/syslog-ng/pull/2584)
-|3|format nonliteral fixes | [#2567](https://github.com/balabit/syslog-ng/pull/2567)
-|4|test_stats_cluster: rewrite test cases in criterion | [#2586](https://github.com/balabit/syslog-ng/pull/2586)
-|5|test_template_compile: rewrite test cases in criterion | [#2591](https://github.com/balabit/syslog-ng/pull/2591)
-|6|test_timestamp_serialize: rewrite test cases in criterion | [#2593](https://github.com/balabit/syslog-ng/pull/2593)
-|7|test_filters: rewrite test cases in criterion | [#2594](https://github.com/balabit/syslog-ng/pull/2594)
-|8|test_cfg_lexer_subst: rewrite test cases in criterion | [#2599](https://github.com/balabit/syslog-ng/pull/2599)
-|9|test_decode: rewrite test cases in criterion | [#2615](https://github.com/balabit/syslog-ng/pull/2615)
-|10|test_host_resolve: rewrite test cases in criterion | [#2616](https://github.com/balabit/syslog-ng/pull/2616)
-|11|test_transport_mapper: rewrite test cases in criterion | [#2617](https://github.com/balabit/syslog-ng/pull/2617)
-|12|test_encode: rewrite test cases in criterion | [#2618](https://github.com/balabit/syslog-ng/pull/2618)
-|13|test_systemd_journal: rewrite test cases in criterion | [#2619](https://github.com/balabit/syslog-ng/pull/2619)
-|14|test_csvparser_perf: rewrite test cases in criterion | [#2620](https://github.com/balabit/syslog-ng/pull/2620)
-|15|test_diskq: rewrite test cases in criterion | [#2621](https://github.com/balabit/syslog-ng/pull/2621)
-|16|undefined warnings fixes | [#2678](https://github.com/balabit/syslog-ng/pull/2678)
-|17|old style definition warning fixes | [#2680](https://github.com/balabit/syslog-ng/pull/2680)
+|1|scl: add sumologic-http and sumologic-syslog | [#3194](https://github.com/syslog-ng/syslog-ng/pull/3194)
+|2|rewrite: added conditional set-tag rule | [#3190](https://github.com/syslog-ng/syslog-ng/pull/3190)
