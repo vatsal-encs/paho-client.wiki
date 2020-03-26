@@ -1,5 +1,5 @@
 ### About myself
-I'm Vatsal Sisodiya, a graduate student in **Masters in Software Engineering** program at Concordia University.
+I'm Vatsal Sisodiya, a graduate student of **Masters in Software Engineering** program at Concordia University.
 
 Apart from college studies, I do competitive programming on LeetCode and online computer science courses (edx, Coursera, Udacity) to improve myself as a software developer. I have 2+ years of professional work experience in C, IoT, NodeJS, and Python programming. Also, I am an active contributor to various open source projects.
 
