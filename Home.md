@@ -22,8 +22,8 @@ MQTT is a machine-to-machine (M2M)/"Internet of Things" connectivity protocol. I
 - New feature documentation
 
 ### Why the project is interesting for me?
-I like to do scripting tasks which can automate the things. I am fascinated with the design of syslog-ng.
-I have used syslog-ng in my project called: Earth quake sensor. Basically, this product can sense the earthquake and then it can send the sensor measurements over Amazon Cloud. On Amazon EC2 cloud instance, I had configured syslog-ng to listen for alarm messages and log those messages in files.
+I like working on MQTT based projects. I am fascinated with the internal design and architecture of syslog-ng.
+I have used syslog-ng in one of the IP-PBX products. This product has the feature to send SMS from an incoming email using GSM engine. To debug SMS module, I configured syslog-ng server to receive messages from SMS module. Then the server further sends the messages over the custom TCP port.
 
 ### What are the knowledge areas required for the success of the project? 
 - Working knowledge of MQTT publisher/subscriber
@@ -31,13 +31,13 @@ I have used syslog-ng in my project called: Earth quake sensor. Basically, this 
 - Different aspects and difficulties of high-performance message transfer
 
 ### I am comfortable with
-- MQTT protocol specifications: https://github.com/vatsal-encs/paho-client
+- MQTT protocol
 - Python and C programming
 - git (Contribution through Pull requests)
 
 ### I need to improve on
 - Familiarity with TCP/IP and TLS
-- Creating new source/destination in syslog-ng
+- Creating a new source/destination in syslog-ng
 
 ## Project timeline
 ### May 4 - June 1: (Community Bonding Period)
@@ -45,27 +45,26 @@ I have used syslog-ng in my project called: Earth quake sensor. Basically, this 
 - Improve my knowledge of how to create a new source/destination module in syslog-ng
 
 ### June 1 - June 15:
-- Locate files which are referenced in the configuration
-(e.g. properties file in case of kafka destination)
-- Make a new function in Debun script which can list those files
-- Setup a testbench of various Unix systems such as Solaris, FreeBSD, Fedora, Oracle etc.
+- Create a new mqtt source module in syslog-ng
+- Integrate C paho library and develop a code to create mqtt subscriber
+- Add options to configure mqtt broker ip address and port number
 
 ### June 16 - June 28:
-- Develop tests using shunit2 framework for newly added functionality
-- Test the code on different Unix systems (i.e. using testbench or configuring a virtual machine)
+- Develop tests using criterion framework for newly added mqtt source
+- Test the code and resolve bugs
 - Code review with the mentor
 
 ### June 29 - July 3:
 - Submit Phase 1 evaluation
-- Note down feedback from metro
+- Note down improvement point from mentor
 
 ### July 4 - July 15:
-- Phase 1 Review and Changes
-- Implement a function which can collect syslog-ng's internal logs with possibly 
-higher log level (debug, info, notice, warm, err)
+- Create a new mqtt destination module in syslog-ng
+- Develop a plugin code for mqtt publisher in destination
+- Add options to configure mqtt broker ip address and port number
 
 ### July 16 - July 26:
-- Develop test cases for newly added code in Debun
+- Develop test cases for mqtt destination module
 - Code review and changes
 - Bug fixing
 
@@ -81,7 +80,7 @@ higher log level (debug, info, notice, warm, err)
 - Review both the code and the documentation
 
 ### Aug 24 - Aug 31:
-- Make a new pull request on syslog-ng for all completed tasks of Debun project
+- Make a new pull request on syslog-ng for all completed tasks of mqtt project
 - Fix code reviews of pull request
 - Submit final evaluation
 
