@@ -1,7 +1,7 @@
 ### About myself
 I'm Vatsal Sisodiya, a graduate student of **Masters in Software Engineering** program at Concordia University.
 
-Apart from college studies, I do competitive programming on LeetCode and online computer science courses (Coursera, Udacity) to improve myself as a software developer. I have 2+ years of professional work experience in C, IoT, NodeJS, and Python programming.
+Apart from college studies, I build cool websites in my free time. Also, I do competitive programming on LeetCode and online computer science courses (Coursera, Udacity) to improve myself as a software developer. I have 2+ years of professional work experience in C, IoT, NodeJS, and Python programming.
 
 I can work 20-30 hours per week or even more according to the requirements.
 
@@ -12,7 +12,6 @@ I can work 20-30 hours per week or even more according to the requirements.
 |:---|:---|
 |Email| vatsal.encs@gmail.com|
 |Github| https://github.com/vatsal-encs|
-|Telegram| |
 
 ### Project overview
 MQTT is a machine-to-machine (M2M)/"Internet of Things" connectivity protocol. It was designed as an extremely lightweight publish/subscribe messaging transport. It is useful for connections with remote locations where a small code footprint is required and/or network bandwidth is at a premium. The main goal is to create MQTT subscriber/publisher in syslog-ng, over the already present TCP/IP implementation.
